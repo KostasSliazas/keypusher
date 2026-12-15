@@ -1,0 +1,1 @@
+!function(t){"use strict";let e=t.documentElement,s=t.getElementById("sidebar"),c=t.getElementById("menu");t.addEventListener("click",function t(i){"menu"===i.target.id?(e.classList.toggle("acti"),c.classList.toggle("act"),s.classList.toggle("active")):(s.classList.remove("active"),c.classList.remove("act"),e.classList.remove("acti"))})}(document);

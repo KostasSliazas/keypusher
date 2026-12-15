@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyPusher</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body>
+    <header>
+      <div class="topbtn">
+        <div class="toggle-btn" id="menu"></div>
+      </div>
+      <div id="sidebar">
+        <ul>
+          <li><a href="./index.html">about</a></li>
+          <li><a href="./screenshots.html">Screenshots</a></li>
+          <li><a href="./downloads.html">downloads</a></li>
+          <li><a href="./donate.html">donate</a></li>
+        </ul>
+      </div>
+    </header>
+    <div class="wrap">
+      <main>
+        <h1>KeyPusher</h1>
+
+        <p>
+          A lightweight, customizable keyboard visualizer built with
+          <strong>Qt 6 and C++</strong> for Linux desktops.
+        </p>
+
+        <p>
+          KeyPusher is a small, open-source desktop utility focused on
+          simplicity, low resource usage and practical functionality.
+        </p>
+        <p>
+          KeyPusher displays your keystrokes in a floating, movable overlay. It
+          is useful for screen recordings, tutorials, presentations,
+          demonstrations and everyday desktop use.
+        </p>
+
+        <h2>Features</h2>
+
+        <ul>
+          <li>
+            <strong>Global keyboard detection</strong> – captures keyboard input
+            system-wide.
+          </li>
+          <li>
+            <strong>Floating overlay</strong> – displays pressed keys in a
+            compact, movable window.
+          </li>
+          <li>
+            <strong>Adjustable opacity</strong> – customize window transparency.
+          </li>
+          <li>
+            <strong>Customizable appearance</strong> – adjust visual settings to
+            suit your desktop.
+          </li>
+          <li>
+            <strong>Persistent settings</strong> – saves your preferences
+            between sessions.
+          </li>
+          <li>
+            <strong>Lightweight</strong> – built with Qt 6 and native Linux
+            functionality.
+          </li>
+        </ul>
+
+        <h2>Compatibility</h2>
+
+        <p>
+          KeyPusher is developed and tested on <strong>Kubuntu</strong>, an
+          Ubuntu-based Linux distribution featuring the KDE Plasma desktop.
+        </p>
+
+        <p>Expected compatibility includes:</p>
+
+        <ul>
+          <li>Kubuntu</li>
+          <li>Ubuntu</li>
+          <li>KDE Plasma desktop</li>
+          <li>
+            Other Linux distributions with compatible Qt 6 and Linux input
+            interfaces
+          </li>
+        </ul>
+
+        <p>
+          Compatibility with other desktop environments may depend on window
+          management and input-device permission configurations.
+        </p>
+
+        <h2>Requirements</h2>
+
+        <ul>
+          <li>Linux operating system</li>
+          <li>Qt 6 libraries</li>
+          <li>C++ compiler</li>
+          <li>Linux input device access</li>
+        </ul>
+
+        <h2>Permissions</h2>
+
+        <p>
+          Global keyboard detection requires access to Linux input devices
+          located under <code>/dev/input/</code>.
+        </p>
+
+        <p>
+          Depending on your system configuration, additional permissions may be
+          required. KeyPusher is designed with the possibility of using a
+          separate privileged helper instead of running the entire graphical
+          application as root.
+        </p>
+
+        <h2>Window Management</h2>
+
+        <p>
+          KeyPusher is designed to work as an always-on-top floating overlay,
+          keeping pressed keys visible above other application windows.
+        </p>
+
+        <p>
+          On Kubuntu with KDE Plasma, the window can be configured to stay above
+          other windows using the native window-management features. This makes
+          it convenient for screen recordings, tutorials and presentations.
+        </p>
+
+        <p>
+          On other desktop environments, always-on-top behavior may depend on
+          the window manager and its support for Qt window flags.
+        </p>
+      </main>
+      <footer class="display-flex display-center">by Kostas Šliažas</footer>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+
+</html>
