@@ -15,7 +15,7 @@ A lightweight keyboard visualizer built with Qt. KeyPusher displays your keystro
 
 ## Screenshots
 
-![KeyPusher](screenshots.png)
+![KeyPusher](img/screenshots.png)
 
 ## Requirements
 
